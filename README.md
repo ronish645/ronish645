@@ -2,7 +2,7 @@
 
 CS senior at **San Francisco Bay University** (graduating Dec 2026). I build **AI applications that do real work**: LLM agents, retrieval (RAG) and tool-calling systems, and the evals that prove they're reliable.
 
-I'm looking for **Forward Deployed Engineer · Solutions Engineer · Applied AI** roles, where the job is to take a customer's messy problem and ship something that works.
+I'm looking for **Forward Deployed Engineer/Solutions Engineer · Applied AI** roles, where the job is to take a customer's messy problem and ship something that works.
 
 ---
 
